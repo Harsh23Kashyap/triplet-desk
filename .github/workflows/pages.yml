@@ -29,6 +29,12 @@ jobs:
           node check_browser_math.mjs
           node --check site/app.mjs
           python scripts/build_site.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cloud-reproduction-evidence
+          path: CLOUD_REPRODUCTION.json
+          if-no-files-found: ignore
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

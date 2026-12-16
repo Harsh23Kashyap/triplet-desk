@@ -31,7 +31,7 @@ python scripts/build_site.py
 python -m http.server 8000 --directory site
 ```
 
-The collector refuses an existing destination. Original first-results are retained. The independent checker does not import collector logic; it reconstructs matrix sums, exact fractions, input coverage, Gram determinants, validity, permutations and authored-reference distances. A complete local repeat produced byte-identical outputs. CI runs a fresh complete census, compares all three output bodies, checks browser arithmetic and the full projection, then publishes the site.
+The collector refuses an existing destination. Original first-results are retained. The independent checker does not import collector logic; it reconstructs matrix sums, exact fractions, input coverage, Gram determinants, validity, permutations and authored-reference distances. A complete local repeat produced byte-identical outputs. CI runs a fresh complete census, compares inputs and summary bytes exactly, every rational/primary field exactly, and only floating diagnostic leaves within 1e−12, checks browser arithmetic and the full projection, then publishes the site.
 
 ## Scope and sources
 
