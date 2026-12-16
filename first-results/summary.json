@@ -1,0 +1,114 @@
+{
+  "generic_affinity": {
+    "cases": 9261,
+    "gram_psd": 6825,
+    "negative_inputs": 0,
+    "zero_totals": 1,
+    "methods": {
+      "literal": {
+        "defined": 9260,
+        "valid": 0,
+        "undefined_or_abstained": 1
+      },
+      "normalized_literal": {
+        "defined": 9260,
+        "valid": 9260,
+        "undefined_or_abstained": 1
+      },
+      "figure": {
+        "defined": 9260,
+        "valid": 9260,
+        "undefined_or_abstained": 1
+      },
+      "guard": {
+        "defined": 9260,
+        "valid": 9260,
+        "undefined_or_abstained": 1
+      },
+      "uniform": {
+        "defined": 9261,
+        "valid": 9261,
+        "undefined_or_abstained": 0
+      },
+      "softmax": {
+        "defined": 9261,
+        "valid": 9261,
+        "undefined_or_abstained": 0
+      }
+    },
+    "by_gram_status": {
+      "True": {
+        "literal": 0,
+        "normalized_literal": 6824,
+        "figure": 6824,
+        "guard": 6824,
+        "uniform": 6825,
+        "softmax": 6825
+      },
+      "False": {
+        "literal": 0,
+        "normalized_literal": 2436,
+        "figure": 2436,
+        "guard": 2436,
+        "uniform": 2436,
+        "softmax": 2436
+      }
+    }
+  },
+  "rational_unit_cosine": {
+    "cases": 364,
+    "gram_psd": 364,
+    "negative_inputs": 178,
+    "zero_totals": 0,
+    "methods": {
+      "literal": {
+        "defined": 364,
+        "valid": 0,
+        "undefined_or_abstained": 0
+      },
+      "normalized_literal": {
+        "defined": 364,
+        "valid": 292,
+        "undefined_or_abstained": 0
+      },
+      "figure": {
+        "defined": 364,
+        "valid": 203,
+        "undefined_or_abstained": 0
+      },
+      "guard": {
+        "defined": 186,
+        "valid": 186,
+        "undefined_or_abstained": 178
+      },
+      "uniform": {
+        "defined": 364,
+        "valid": 364,
+        "undefined_or_abstained": 0
+      },
+      "softmax": {
+        "defined": 364,
+        "valid": 364,
+        "undefined_or_abstained": 0
+      }
+    },
+    "by_gram_status": {
+      "True": {
+        "literal": 0,
+        "normalized_literal": 292,
+        "figure": 203,
+        "guard": 186,
+        "uniform": 364,
+        "softmax": 364
+      },
+      "False": {
+        "literal": 0,
+        "normalized_literal": 0,
+        "figure": 0,
+        "guard": 0,
+        "uniform": 0,
+        "softmax": 0
+      }
+    }
+  }
+}

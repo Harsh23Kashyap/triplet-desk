@@ -1,0 +1,7 @@
+{
+  "all_zero": "affinity-0000",
+  "negative_invalid_figure": "cosine-004",
+  "negative_valid_guard_abstains": "cosine-050",
+  "non_cosine_affinity": "affinity-0041",
+  "clear_nonnegative": "affinity-8820"
+}

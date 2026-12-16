@@ -1,0 +1,15 @@
+{
+  "all_scientific_bodies_byte_equal": {
+    "summary.json": true,
+    "inputs.json": true,
+    "records.json": true
+  },
+  "original_seals_unchanged": 6,
+  "independent_repeat": {
+    "independent_checked": 9625,
+    "permutations": 57750,
+    "validity_and_aggregate_counts_pass": true,
+    "source_expert_data_used": false
+  },
+  "no_expert_data_or_model_inference": true
+}

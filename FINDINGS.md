@@ -1,0 +1,15 @@
+# Triplet conversion audit — findings
+
+The source figure and displayed equation use different denominator conventions. The audit distinguishes them; it does not establish how the authors computed their reported results.
+
+The full finite census contains 9,261 generic nonnegative affinity triples and 364 valid rational unit-vector cosine Gram triples, each checked under all six labelpermutations. On nonzero generic affinities the ordered-expression weights sum2, as known analytically before execution; normalizing them makes a valid distribution but confines each probability to[1/4,1/2]. The Figure1/unordered interpretation equals ordinary opposite-edge normalization, already a source control, and is valid for all 9,260 positive-total nonnegativecases. All zero remains undefined. No novel correction or expert accuracy claim.
+
+The more useful inputboundary: all 364 constructed cosine matrices are valid Gram matrices, but 178 contain negative edges. Figure1's opposite-edge normalization is a valid probability distribution in203/364 cases and invalid in161/364. A conservative nonnegative-domain guard returns valid distributions for186/364 and abstains on 178/364. It also rejects 17 cases whose signed ratios happen to be valid. That coverage cost remains visible. Uniform and ordinary fixed-temperature softmax are valid onall 364; validity alone saysnothing about which annotation is the right outlier.
+
+Of 9,261 generic nonnegativeaffinity triples,2,436 are not valid cosine Gram matrices. They remain valid inputs to a generic affinity conversion, but must not be described as possible cosine embeddings. These counts describe the registered finite grids, not prevalence in text embeddings.
+
+The independent matrix-based checker passed all 9,625 cases and 57,750 permutations, exact conversions, Gram determinants, method validity, authored-reference Hellinger distances and aggregate counts. It imports no collector logic. First outputs 2171ba4 were committed before analysis; protocol 3506758 and implementation 706c968 preceded execution. Checker was strengthened at e41c3f1 before analysis. A fresh complete repeat and independent checker passed; all three scientific output files are byte-identical, and all six original scientific seals are unchanged.
+
+No source expert judgments or new model outputs were acquired. Hellinger diagnostics use only authored one-hot/uniformreferences, explicitly not teacher labels. The known normalized-literal one-hot lower bound must not be used to explain a coincidentally similar source Table 2 number. A presentation ambiguity and validityboundary cannot establish that the authors used either conversion, nor explain the reported metric performance.
+
+Application: a conversion review desk can inspect the actual input affinities, formula convention, normalization, negative entries, Gram feasibility and abstention, then export a review. It does not replace domainexperts, evaluate teaching quality or advise students. Original paper and unlicensed code remain private; public source attribution and all limitations retained. Contacthold for external master’s advising remains; no outreach.
