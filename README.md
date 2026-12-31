@@ -20,7 +20,7 @@ Saved evidence is loaded in hash-verified bundles. The browser's exact rational 
 
 ## Reproduce
 
-Python3.11+ standard library and Node18+; no package installation, model weights or paid service.
+Python 3.11+ standard library and Node 18+; no package installation, model weights or paid service.
 
 ```
 python study.py --out reproduction-results
